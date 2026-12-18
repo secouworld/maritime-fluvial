@@ -7,6 +7,10 @@
 ## Description
 Outils légers pour les activités maritimes et fluviales.
 
+## Guide disponible
+
+[Repères pour préparer une sortie en mer](docs/REPERES-MARITIMES.md) : sources, sécurité et limites de la fiche.
+
 ## Domaines / Métiers / Consoles concernés
 - Marins
 - capitaines
@@ -22,7 +26,7 @@ Outils légers pour les activités maritimes et fluviales.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide maritime disponible; les outils de navigation et de flotte restent prévus.
 
 ## Classement et suivi
 
@@ -44,5 +48,5 @@ Outils légers pour les activités maritimes et fluviales.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Le guide maritime ci-dessus est disponible; les outils listés restent prévus et la navigation fluviale n'est pas encore couverte.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
